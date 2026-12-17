@@ -3,8 +3,8 @@
 A World of Warcraft addon that automatically accepts summon requests after a configurable countdown. Never miss a summon while tabbed out, and never get yanked into a fight you didn't mean to join.
 
 **Author:** icey2488  
-**Interface:** 12.0.5 (Midnight)  
-**Version:** 1.2.0
+**Interface:** 12.1.7 and 12.2.0 (Midnight)  
+**Version:** 1.2.1
 
 ---
 
@@ -85,6 +85,9 @@ If combat, death, or manual cancellation occurs before the countdown finishes, t
 ---
 
 ## Changelog
+
+### 1.2.1
+- TOC now lists both 12.1.7 (`120107`) and 12.2.0 (`120200`), so the addon loads without the out-of-date flag on live and on patch 12.2. No code changes.
 
 ### 1.2.0
 - Minimap button resized to standard small circular style (20px icon, gold ring border) matching other addons.

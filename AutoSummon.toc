@@ -1,4 +1,4 @@
-## Interface: 120005
+## Interface: 120107, 120200
 ## Title: AutoSummon
 ## Notes: Automatically accepts summons after a configurable delay
 ## Author: icey2488
