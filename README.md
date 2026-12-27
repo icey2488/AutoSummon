@@ -30,27 +30,28 @@ A World of Warcraft addon that automatically accepts summon requests after a con
 - **Summon expiry handling** — if the summon expires or is cancelled on the other end, the countdown is cleaned up immediately.
 - **Delay capped to summon time** — if your configured delay is longer than the remaining summon window, it is automatically shortened so the accept always fires in time.
 - **Per-character delay override** — set a different delay per character while keeping a global default for the rest of your roster.
-- **Minimap button** — small circular icon on the minimap edge; click to open settings, drag to reposition. Can be hidden from the options panel.
-- **WoW Options integration** — appears in the AddOns tab of the game's Options panel (ESC → Options → AddOns).
-- **Tooltips** — hover over any option in the settings panel for a plain-English explanation of what it does.
+- **Minimap button** — small circular icon on the minimap edge; click to open settings, drag to reposition. Can be hidden on the Appearance page.
+- **WoW Options integration** — has a page in the AddOns tab of the game's Options panel (ESC → Options → AddOns) with a button that opens the settings.
+- **Themes** — Ice, Frost, High contrast and Clear Sight (colorblind-safe), or Auto to follow the game's Colorblind Mode. Shared with ReadyCheck Loadouts and MilestoneKeys.
 - **Slash commands** — full control from the chat box if you prefer.
 
 ---
 
 ## Options Panel
 
-Open with `/as`, `/as options`, or click the minimap button.
+Open with `/as` or click the minimap button. The game's own Options panel also has a button for it.
 
 | Option | Description |
 |---|---|
-| **Delay slider / text box** | Seconds to wait before accepting (0–60). 0 accepts instantly. |
-| **Per-character delay override** | When checked, this character uses its own delay value instead of the global one. Useful for alts with different playstyles. |
-| **Enable AutoSummon** | Master switch. Uncheck to disable all auto-accepting without changing other settings. |
-| **Play sound alert** | Plays the Ready Check sound when a summon is detected. |
-| **Show summoner and destination** | Prints the caster's name and target zone in the countdown chat message. |
-| **Cancel if you enter combat** | Aborts the countdown when you pull a mob or get attacked. |
-| **Cancel if you die** | Aborts the countdown if you die before it finishes. |
-| **Show minimap button** | Shows or hides the AutoSummon icon on the minimap edge. |
+| **Delay before accepting** | Seconds to wait before accepting (0–60). 0 accepts instantly. |
+| **Separate delay for this character** | When on, this character uses its own delay value instead of the global one. Useful for alts with different playstyles. |
+| **Enable AutoSummon** | Master switch. Turn it off to disable all auto-accepting without changing other settings. |
+| **Play a sound** | Plays the Ready Check sound when a summon is detected. |
+| **Show who and where in chat** | Prints the caster's name and target zone in the countdown chat message. |
+| **If you enter combat** | Aborts the countdown when you pull a mob or get attacked. |
+| **If you die** | Aborts the countdown if you die before it finishes. |
+| **Theme** | Ice, Frost, High contrast, Clear Sight, or Auto. |
+| **Show the minimap button** | Shows or hides the AutoSummon icon on the minimap edge. |
 
 ---
 
@@ -87,7 +88,12 @@ If combat, death, or manual cancellation occurs before the countdown finishes, t
 ## Changelog
 
 ### 1.2.1
-- TOC now lists both 12.1.7 (`120107`) and 12.2.0 (`120200`), so the addon loads without the out-of-date flag on live and on patch 12.2. No code changes.
+- TOC now lists both 12.1.7 (`120107`) and 12.2.0 (`120200`), so the addon loads without the out-of-date flag on live and on patch 12.2.
+- New look, shared with ReadyCheck Loadouts and MilestoneKeys, with four themes (Ice, Frost, High contrast, Clear Sight) and Auto, which follows the game's Colorblind Mode. All settings carry over.
+- The settings window has two pages, General and Appearance, can be resized, closes with Escape and follows the game's Text Size setting. The page in the game's own Options panel is now a short one with a button that opens it.
+- Fixed `/as options`, which failed instead of opening the Options panel.
+- Fixed the minimap button toggle: it takes effect at once, and a hidden button stays hidden after you log back in.
+- Fixed an error when dragging the minimap button.
 
 ### 1.2.0
 - Minimap button resized to standard small circular style (20px icon, gold ring border) matching other addons.
@@ -110,3 +116,9 @@ If combat, death, or manual cancellation occurs before the countdown finishes, t
 
 ### 1.0.0
 - Initial release: configurable delay, slider + text input, enable/disable toggle.
+
+---
+
+## Credits
+
+The fonts in `Libs/IcehunterTheme-1.0/Fonts` (Geist, Geist Mono and Fraunces) are under the SIL Open Font License; the license texts are next to them.
