@@ -4,7 +4,7 @@ A World of Warcraft addon that automatically accepts summon requests after a con
 
 **Author:** icey2488  
 **Interface:** 12.1.7 and 12.2.0 (Midnight)  
-**Version:** 1.2.1
+**Version:** 1.3.0
 
 ---
 
@@ -87,35 +87,7 @@ If combat, death, or manual cancellation occurs before the countdown finishes, t
 
 ## Changelog
 
-### 1.2.1
-- TOC now lists both 12.1.7 (`120107`) and 12.2.0 (`120200`), so the addon loads without the out-of-date flag on live and on patch 12.2.
-- New look, shared with ReadyCheck Loadouts and MilestoneKeys, with four themes (Ice, Frost, High contrast, Clear Sight) and Auto, which follows the game's Colorblind Mode. All settings carry over.
-- The settings window has two pages, General and Appearance, can be resized, closes with Escape and follows the game's Text Size setting. The page in the game's own Options panel is now a short one with a button that opens it.
-- Fixed `/as options`, which failed instead of opening the Options panel.
-- Fixed the minimap button toggle: it takes effect at once, and a hidden button stays hidden after you log back in.
-- Fixed an error when dragging the minimap button.
-
-### 1.2.0
-- Minimap button resized to standard small circular style (20px icon, gold ring border) matching other addons.
-- Added "Show minimap button" toggle in the options panel.
-- Fixed widget name collision that caused the delay text box to be invisible in the WoW Options panel.
-- Replaced deprecated `SUMMON_PENDING_DIALOG` / `CANCEL_SUMMON` events with `INCOMING_SUMMON_CHANGED` for Midnight compatibility.
-- Settings now appear in WoW Options > AddOns tab via `Settings.RegisterCanvasLayoutCategory`.
-
-### 1.1.0
-- Added summoner and destination info in countdown message.
-- Added sound alert on summon detection.
-- Added cancel-on-combat and cancel-on-death options.
-- Added per-character delay override (`SavedVariablesPerCharacter`).
-- Added minimap button (draggable).
-- Added tooltips on all settings panel options.
-- Delay is now automatically capped to the remaining summon window.
-- Static popup is now dismissed after accepting.
-- Upgraded `ConfirmSummon()` to `C_SummonInfo.ConfirmSummon()` for Midnight compatibility.
-- Expanded `/as status` to show all settings at once.
-
-### 1.0.0
-- Initial release: configurable delay, slider + text input, enable/disable toggle.
+See [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

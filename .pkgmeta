@@ -10,9 +10,13 @@ externals: {}
 
 # LibStub and IcehunterTheme-1.0 are checked in under Libs/, so there is nothing to fetch.
 
+# Without this, players would see the list of commits instead.
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
 # Files and folders to leave out of the packaged zip.
 ignore:
   - README.md
   - .github
-  - "*.md"
   - AutoSummon_curseforge_logo.png
